@@ -15,4 +15,4 @@ telegramda botlarni testlash
 `/set_source @manba_kanal`
 `/add_target @maqsad_kanal1`
 
-telethonda qilinagan bot yaxshi ishaldi lekin bitta joyi botni ishlatib qoyish tg accaunt serverda turishi kerak sianssi !
+telethonda qilinagan bot yaxshi ishladi lekin bitta biroz xafliroq joyi botni ishlatib qoyish tg accaunt serverda turishi kerak sianssi !
